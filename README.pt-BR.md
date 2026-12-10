@@ -83,3 +83,11 @@ python -m erp_etl.pipeline --api-url http://127.0.0.1:8000 --db-path inventory.d
 | `SKU-0001` | `WH-EAST` | 105 | 89 | -16 | 15.24 | -228.00 | `DISCREPANCY_ALERT` | `true` |
 | `SKU-0002` | `WH-WEST` | 110 | 107 | -3 | 2.73 | -48.00 | `MINOR_VARIANCE` | `false` |
 | `SKU-0003` | `WH-CENTRAL` | 115 | 115 | 0 | 0.00 | 0.00 | `MATCH` | `false` |
+
+### Exemplo de Execução CLI
+
+```text
+ETL Result: {"pages_fetched":5,"total_received":50,"valid_loaded":48,"quarantined":2}
+Reconciled SKUs: 48 | Flagged (>5% variance): 1
+  ALERT SKU-0001: erp=105, physical=89, variance=15.24%, impact=$-228.0
+```
